@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import WorldMap from '../components/WorldMap.astro';
 import { readings } from '../data/readings';
-import { orgs } from '../data/orgs';
+import { orgs, regions } from '../data/orgs';
 import { clusters } from '../data/clusters';
 
 const fromWeb = readings.filter((r) => r.notes === 'web').length;
@@ -33,6 +33,18 @@ const regionCount = new Set(orgs.filter((o) => o.name_verified).map((o) => o.reg
     </a>
   </div>
   <p class="lead" style="text-align:center;font-size:1rem;margin:0 auto 8px">Press <kbd>/</kbd> to search anything.</p>
+
+  <h2>Browse</h2>
+  <div class="browse">
+    <div>
+      <h3>Theory clusters</h3>
+      <div>{clusters.map((c) => <a class="chip t" href={`/theories/clusters/${c.slug}/`}><span class="dot" style={`--dot:${c.color}`}></span>{c.name}</a>)}</div>
+    </div>
+    <div>
+      <h3>Organization regions</h3>
+      <div>{regions.map((r) => <a class="chip o" href={`/organizations/regions/#${r.slug}`}>{r.name}</a>)}</div>
+    </div>
+  </div>
 
   <h2>Where the notes stand</h2>
   <div class="facts">

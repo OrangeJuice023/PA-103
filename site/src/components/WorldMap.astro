@@ -10,8 +10,14 @@ const hubs = [
   <canvas id="world" role="img" aria-label="Pixel-art world map with pulsing points across regions"></canvas>
 </div>
 <style>
-  .worldmap { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; opacity: .8; }
-  canvas { display: block; width: 100%; min-width: 560px; aspect-ratio: 144 / 57; image-rendering: pixelated; }
+  .worldmap { position: absolute; inset: -6% -10%; display: flex; align-items: center; justify-content: center; pointer-events: none; opacity: .9; }
+  /* Stretched: the canvas bleeds past the hero on all sides and its pixels are
+     pulled wide (scaleX), so the map reads as one sweeping band, not a box. */
+  canvas { display: block; width: 125%; min-width: 960px; height: 115%; aspect-ratio: auto; transform: scaleX(1.22); transform-origin: center; image-rendering: pixelated; }
+  @media (max-width: 700px) {
+    .worldmap { inset: -4% -18%; }
+    canvas { min-width: 720px; transform: scaleX(1.12); }
+  }
 </style>
 <script is:inline define:vars={{ WORLD, hubs }}>
   (function () {

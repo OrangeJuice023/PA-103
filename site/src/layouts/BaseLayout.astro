@@ -51,7 +51,10 @@ const shellClass = ['shell', side ? '' : 'no-side', side && toc.length === 0 ? '
     <nav class="bottom-bar" aria-label="Quick">
       <a href="/theories/">Theories</a><a href="/organizations/">Organizations</a><a href="/compare/">Compare</a>
     </nav>
-    <footer class="site">Study material, not a validated source. Outside research is labelled WEB and is not professor content.</footer>
+    <footer class="site">
+      <nav aria-label="Footer"><a href="/theories/">Theories</a><a href="/organizations/">Organizations</a><a href="/compare/">Compare</a><a href="/about/">About</a></nav>
+      <div>Study material, not a validated source. Outside research is labelled WEB and is not professor content.</div>
+    </footer>
 
     <dialog class="search" id="search-dialog" aria-label="Search">
       <div id="search"></div>

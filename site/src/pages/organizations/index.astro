@@ -9,6 +9,7 @@ import { regions, orgs, types } from '../../data/orgs';
   <p class="lead">{orgs.length} organizations from the student report list. Most are outside-research drafts until the groups present.</p>
   <PillarTabs tabs={orgTabs} />
   <h2>By region</h2>
+  <p class="lead" style="font-size:1rem">{regions.length} groups, {orgs.length} organizations.</p>
   <div class="grid">
     {regions.map((r) => (
       <a class="card org" href={`/organizations/regions/#${r.slug}`}>
@@ -17,6 +18,7 @@ import { regions, orgs, types } from '../../data/orgs';
     ))}
   </div>
   <h2>By type</h2>
+  <p class="lead" style="font-size:1rem">{types.length} types, from security blocs to summit forums.</p>
   <div class="grid">
     {types.map((t) => (
       <a class="card org" href={`/organizations/types/#${t.slug}`}>

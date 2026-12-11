@@ -231,4 +231,36 @@ footer.site nav a { color: var(--muted); font-weight: 500; } footer.site nav a:h
 .rows .n { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 1.6rem; font-size: .88rem; }
 .rows .t { flex: 1; min-width: 0; } .rows .t b { font-weight: 600; } .rows .t span { display: block; color: var(--muted); font-size: .88rem; line-height: 1.35; margin-top: 1px; }
 .rows .tag { font-size: .68rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--warn-bg); color: var(--warn-text); white-space: nowrap; }
+.rows .tag.story { background: var(--theory-soft); color: var(--theory); }
 .rows .chev { color: var(--muted); opacity: .6; transition: transform .12s; }
+
+/* exam practice */
+.exam-cta { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 32px 0 8px; padding: 26px 30px; border-radius: 24px; color: var(--text); background: linear-gradient(140deg, var(--theory-soft), var(--surface) 60%); box-shadow: var(--shadow); transition: transform .2s; }
+.exam-cta:hover { text-decoration: none; transform: scale(1.008); }
+.exam-cta small { font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; color: var(--theory); }
+.exam-cta h2 { margin: 4px 0 6px; font-size: 1.7rem; }
+.exam-cta p { margin: 0; color: var(--muted); }
+.exam-cta .go { white-space: nowrap; font-weight: 600; color: var(--theory); }
+@media (max-width: 640px) { .exam-cta { flex-direction: column; align-items: flex-start; } }
+details.essay, details.mini { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); margin: 0 0 12px; overflow: hidden; }
+details.essay summary, details.mini summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 12px; padding: 15px 18px; font-weight: 600; }
+details.essay summary::-webkit-details-marker, details.mini summary::-webkit-details-marker { display: none; }
+details.essay summary::after, details.mini summary::after { content: '+'; margin-left: auto; color: var(--muted); font-weight: 400; font-size: 1.2rem; line-height: 1; flex: none; }
+details.essay[open] summary::after, details.mini[open] summary::after { content: '\2013'; }
+details.essay .n, details.mini .n { color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 600; min-width: 1.4rem; flex: none; }
+details.essay .q, details.mini .q { flex: 1; }
+details.essay .meta { display: flex; gap: 6px; flex: none; }
+details.essay .meta .badge { white-space: nowrap; }
+details.essay .body { padding: 0 18px 18px 48px; }
+details.essay .thesis { background: var(--theory-soft); color: var(--text); border-radius: 12px; padding: 12px 16px; font-size: .95rem; }
+details.essay h4 { margin: 1.2rem 0 .4rem; font-size: 1rem; }
+details.essay ul { margin: .2rem 0; padding-left: 1.2rem; } details.essay li { margin: 4px 0; font-size: .95rem; }
+details.essay .conclusion { font-size: .95rem; border-left: 3px solid var(--theory); padding-left: 12px; }
+details.essay .pitfalls { background: var(--warn-bg); color: var(--warn-text); border-radius: 12px; padding: 12px 16px; font-size: .9rem; margin-top: 12px; }
+details.essay .pitfalls ul { margin: .4rem 0 0; }
+details.essay .links { margin: 14px 0 0; }
+details.mini ul, details.mini ol.opts { margin: 0; padding: 0 18px 6px 64px; }
+details.mini li { margin: 4px 0; font-size: .93rem; }
+details.mini .why { margin: 8px 0 0; padding: 10px 18px 16px 64px; font-size: .93rem; }
+details.mini ol.opts li.right { font-weight: 700; color: var(--theory); }
+@media (max-width: 640px) { details.essay .body { padding-left: 18px; } details.essay .meta { display: none; } details.mini ul, details.mini ol.opts, details.mini .why { padding-left: 46px; } }

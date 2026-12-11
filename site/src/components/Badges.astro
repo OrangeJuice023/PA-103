@@ -17,6 +17,7 @@ const { reading, org } = Astro.props as { reading?: Reading; org?: Org };
   {org && (
     <>
       {org.name_verified ? <span class="badge web">WEB: outside research</span> : <span class="badge flag">FLAG: name unverified</span>}
+      {org.topicNote && <span class="badge class">CLASS REPORT: group report incorporated</span>}
       <span class="badge">{org.name_verified ? 'DRAFT' : 'TODO'}</span>
       <span class="badge">Reporter: {org.reporter}</span>
     </>
@@ -28,6 +29,9 @@ const { reading, org } = Astro.props as { reading?: Reading; org?: Org };
 {org && !org.name_verified && (
   <p class="banner">The name of this organization is not confirmed (see the open questions in 00_NORTH_STAR.md). Nothing is written about it on purpose.</p>
 )}
-{org && org.name_verified && (
+{org && org.name_verified && org.topicNote && (
+  <p class="banner">The research note below is outside research, but this page also carries the group's class report. For the exam, trust the class report first.</p>
+)}
+{org && org.name_verified && !org.topicNote && (
   <p class="banner">Outside research draft. Replace it with the group's report once they present.</p>
 )}

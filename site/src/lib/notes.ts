@@ -21,7 +21,8 @@ export async function readingNotes(r: Reading) {
 export async function orgNotes(o: Org) {
   const note = await find('webOrgs', (id) => id === o.file);
   const story = o.story ? await find('stories', (id) => id === o.story) : undefined;
-  return { note, story };
+  const topic = o.topicNote ? await find('topicNotes', (id) => id === o.topicNote) : undefined;
+  return { note, story, topic };
 }
 
 /** Pulls the "**1. ...?**" answers out of a web reading note, for the five-question matrix. */

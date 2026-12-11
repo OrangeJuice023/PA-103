@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { essays, shortDrills, mcqs } from '../../data/exam';
+import { readingByNum } from '../../data/readings';
+import { orgBySlug } from '../../data/orgs';
+
+const short = (n: number) => {
+  const r = readingByNum(n);
+  return { label: `#${r.num} ${r.author.split(',')[0]} ${r.year}`, href: `/theories/readings/${r.slug}/` };
+};
+const org = (s: string) => {
+  const o = orgBySlug(s);
+  return { label: o.acronym, href: `/organizations/${o.slug}/` };
+};
+const letters = ['A', 'B', 'C', 'D'];
+---
+<BaseLayout title="Exam practice" crumbs={[{ label: 'Exam practice' }]}>
+  <h1>Exam practice</h1>
+  <p class="lead">{essays.length} essay questions with model answers, plus {shortDrills.length} short-answer drills and {mcqs.length} rapid-fire multiple choice. Cover the answer, write your own, then compare.</p>
+  <p class="banner">Model answers are study suggestions written from this site's notes. They are not professor content. For graded work, check every claim against the class slides and the verified topics.</p>
+
+  <h2 id="essays">Essays with model answers</h2>
+  <div class="filters">
+    <label>Part <select id="f-part"><option value="">All</option><option value="Theories">Theories</option><option value="Organizations">Organizations</option><option value="Mixed">Mixed</option></select></label>
+  </div>
+  {essays.map((e, i) => (
+    <details class="essay" data-part={e.part} id={e.id}>
+      <summary><span class="n">{i + 1}</span><span class="q">{e.question}</span><span class="meta"><span class="badge">{e.part}</span><span class="badge">{e.minutes} min</span></span></summary>
+      <div class="body">
+        <p class="thesis"><b>Thesis.</b> {e.thesis}</p>
+        {e.sections.map((s) => (
+          <section><h4>{s.heading}</h4><ul>{s.points.map((p) => <li>{p}</li>)}</ul></section>
+        ))}
+        <p class="conclusion"><b>Closing line.</b> {e.conclusion}</p>
+        <div class="pitfalls"><b>Do not lose marks:</b><ul>{e.pitfalls.map((p) => <li>{p}</li>)}</ul></div>
+        <p class="links">
+          {e.readings.map((n) => { const l = short(n); return <a class="chip t" href={l.href}>{l.label}</a>; })}
+          {e.orgs.map((s) => { const l = org(s); return <a class="chip o" href={l.href}>{l.label}</a>; })}
+        </p>
+      </div>
+    </details>
+  ))}
+
+  <h2 id="drills">Short-answer drills</h2>
+  <p class="lead" style="font-size:1rem">Answer each in 3-5 sentences, then open for the key points a grader looks for.</p>
+  {shortDrills.map((d, i) => (
+    <details class="mini">
+      <summary><span class="n">{i + 1}</span><span class="q">{d.q}</span></summary>
+      <ul>{d.points.map((p) => <li>{p}</li>)}</ul>
+    </details>
+  ))}
+
+  <h2 id="mcq">Rapid-fire multiple choice</h2>
+  <p class="lead" style="font-size:1rem">Pick a letter before opening. The correct answer and the one-line reason are inside.</p>
+  {mcqs.map((m, i) => (
+    <details class="mini">
+      <summary><span class="n">{i + 1}</span><span class="q">{m.q}</span></summary>
+      <ol class="opts" type="A">
+        {m.options.map((o, j) => <li class={j === m.answer ? 'right' : ''}>{o}</li>)}
+      </ol>
+      <p class="why"><b>Answer: {letters[m.answer]}.</b> {m.why}</p>
+    </details>
+  ))}
+
+  <script is:inline>
+    document.getElementById('f-part').addEventListener('change', function (e) {
+      var v = e.target.value;
+      document.querySelectorAll('.essay').forEach(function (d) { d.hidden = !(!v || d.dataset.part === v); });
+    });
+  </script>
+</BaseLayout>

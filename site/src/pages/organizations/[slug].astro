@@ -12,13 +12,15 @@ export function getStaticPaths() {
 }
 const { o } = Astro.props;
 const region = regionBySlug(o.region);
-const { note, story } = await orgNotes(o);
+const { note, story, topic } = await orgNotes(o);
 const Note = note ? (await render(note)).Content : null;
 const Story = story ? (await render(story)).Content : null;
+const Topic = topic ? (await render(topic)).Content : null;
 const lens = o.readings.map(readingByNum);
 const headings = [
   ...(Story ? [{ depth: 2, slug: 'story', text: 'Simplified story' }] : []),
   { depth: 2, slug: 'note', text: 'Note' },
+  ...(Topic ? [{ depth: 2, slug: 'class-report', text: 'Class report' }] : []),
   { depth: 2, slug: 'lens', text: 'Theory lens' },
 ];
 const same = orgs.filter((x) => x.region === o.region);
@@ -38,6 +40,7 @@ const prev = same[i - 1], next = same[i + 1];
   </dl>
   {Story && <section><h2 id="story">Simplified story</h2><div class="prose"><Story /></div></section>}
   <section><h2 id="note">Note</h2>{Note ? <div class="prose"><Note /></div> : <p>No note file found.</p>}</section>
+  {Topic && <section><h2 id="class-report">Class report</h2><div class="prose"><Topic /></div></section>}
   <h2 id="lens">Theory lens</h2>
   {lens.length ? (
     <div>{lens.map((r) => <a class="chip t" href={`/theories/readings/${r.slug}/`} style={`border-color:${clusterBySlug(r.cluster).color}`}>#{r.num} {r.author.split(',')[0]} {r.year}</a>)}</div>

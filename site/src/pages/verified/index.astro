@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { readings } from '../../data/readings';
+import { orgs } from '../../data/orgs';
+import { clusterBySlug } from '../../data/clusters';
+
+const verifiedReadings = readings.filter((r) => r.notes !== 'web');
+const verifiedOrgs = orgs.filter((o) => o.topicNote);
+const stories = readings.filter((r) => r.story).length + orgs.filter((o) => o.story).length;
+const webReadings = readings.length - verifiedReadings.length;
+const webOrgs = orgs.filter((o) => o.name_verified && !o.topicNote).length;
+const source = (r: (typeof readings)[number]) =>
+  r.notes === 'slides' ? 'Class slides' : r.notes === 'reviewer-pdf' ? 'Reviewer PDF' : 'Outside research';
+---
+<BaseLayout title="Verified topics" crumbs={[{ label: 'Verified topics' }]}>
+  <h1>Verified topics</h1>
+  <p class="lead">These pages are backed by class material: lecture slides, the class reviewer, group reports, or the compiled raw notes. Everything else on the site is still outside research (WEB).</p>
+  <p class="banner">Verified means the note comes from class sources, not that it is error-free. Cross-check against your own slides before the exam.</p>
+
+  <div class="facts">
+    <div class="fact"><b>{verifiedReadings.length}</b><span>theory readings with class notes</span></div>
+    <div class="fact"><b>{verifiedOrgs.length}</b><span>organizations with class reports</span></div>
+    <div class="fact"><b>{stories}</b><span>topics with a plain-language story</span></div>
+    <div class="fact"><b>{webReadings + webOrgs}</b><span>pages still outside research (WEB)</span></div>
+  </div>
+
+  <h2>Theory readings with class notes</h2>
+  <ul class="rows">
+    {verifiedReadings.map((r) => (
+      <li>
+        <a href={`/theories/readings/${r.slug}/`}>
+          <span class="n">{r.num}</span>
+          <span class="t"><b><span class="dot" style={`--dot:${clusterBySlug(r.cluster).color}`}></span>{r.author.split(',')[0]} ({r.year})</b><span>{r.title}</span></span>
+          <span class="tag">{source(r)}</span>
+          {r.story && <span class="tag story">Story</span>}
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Organizations with class reports</h2>
+  <ul class="rows">
+    {verifiedOrgs.map((o) => (
+      <li>
+        <a href={`/organizations/${o.slug}/`}>
+          <span class="n">{o.acronym}</span>
+          <span class="t"><b>{o.name}</b><span>Reporter: {o.reporter}</span></span>
+          <span class="tag">Class report</span>
+          {o.story && <span class="tag story">Story</span>}
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Still outside research</h2>
+  <p class="lead" style="font-size:1rem">{webReadings} readings and {webOrgs} organization drafts still rely on outside research. They are usable for orientation, but verify every exam claim against class material.</p>
+  <p>
+    <a class="chip t" href="/theories/readings/">Reading list</a>
+    <a class="chip o" href="/organizations/all/">Organization table</a>
+    <a class="chip t" href="/exam/">Exam practice</a>
+  </p>
+</BaseLayout>

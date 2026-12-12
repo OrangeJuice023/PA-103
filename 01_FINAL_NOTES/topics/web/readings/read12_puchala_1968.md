@@ -5,6 +5,15 @@ Puchala, Donald J. 1968. "The Pattern of Contemporary Regional Integration." *In
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content. (Note: North Star flags year discrepancy — ISQ 12(1) is dated 1968; the course list says March 1969. The journal record confirms 1968.)
 
+**Central idea.**
+Contemporary regional integration follows no single pattern: it is multidimensional, so no one approach (transactional, neo-functional, or federalist) can explain it alone.
+
+**Supporting ideas.**
+- Mapping real cases shows different regions integrating in different ways at different speeds.
+- Transaction flows illuminate some aspects of integration but leave others untouched.
+- The middle position: early transaction fans overstated the method and early critics over-dismissed it.
+- This survey sets up the 1970 verdict on what transaction analysis can and cannot do.
+
 **1. What is "integration"?**
 Puchala examines the pattern of contemporary regional integration as a multidimensional phenomenon. He is known for the "blind men and the elephant" metaphor: integration theory is like blind men touching different parts of an elephant — each captures one aspect but none sees the whole. Integration is too complex for any single theory or approach.
 

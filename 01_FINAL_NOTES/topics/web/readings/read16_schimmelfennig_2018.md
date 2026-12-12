@@ -5,6 +5,15 @@ Schimmelfennig, Frank. 2018. "European Integration (Theory) in Times of Crisis: 
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+The euro and Schengen crises started alike but ended differently: the euro crisis deepened integration while Schengen stalled, and the difference is explained by variation in transnational interdependence and supranational capacity.
+
+**Supporting ideas.**
+- Both crises came from exogenous shocks exposing functional flaws, plus distributional conflict and politicization.
+- The euro area had dense interdependence and a capable ECB; Schengen had neither equivalent pressure nor capacity.
+- The comparison vindicates neo-functionalism conditionally: crises integrate only where interdependence and capacity exist.
+- "More Europe" is therefore a sometimes-food, not an automatic crisis response.
+
 **1. What is "integration"?**
 Integration is a process whose level, scope, or membership can increase or decrease. Schimmelfennig examines how crises affect integration: they may trigger disintegration or further integration depending on conditions.
 

@@ -8,6 +8,15 @@ Nye, Joseph S. 1965. "Patterns and Catalysts in Regional Integration." *Internat
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content. (Note: the course list gives no source for this item; located via DOI/Cambridge Core. Nye's own CV lists it as Autumn 1966; Cambridge/RePEc record it as Fall 1965, vol. 19(4), pp. 870-884 — discrepancy worth flagging.)
 
+**Central idea.**
+There is no automatic federalizing process: economic integration does not necessarily trigger political unity, and voluntary regional integration is not fully predictable because historically unique catalysts matter.
+
+**Supporting ideas.**
+- Three opening questions frame the paper: union without force? A continuous federalizing process? Automatic triggers? The answers are skeptical.
+- Catalysts are a deliberate deus ex machina: accidents and unique histories shape outcomes as much as structures do.
+- Over-politicization and ethnic divisions complicate European models elsewhere, especially in Africa.
+- Regional context decides which conditions apply; no single sequence fits all cases.
+
 **1. What is "integration"?**
 A process: the integration of states into larger unions without the use of force; a continuous "federalizing process" in which economic integration may be a first step toward political unity.
 

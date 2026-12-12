@@ -5,6 +5,15 @@ Gehring, Thomas. 1996. "Integrating Integration Theory: Neo-functionalism and In
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+The intergovernmentalism-versus-neo-functionalism divide is false: both share roots in the middle ground between realism and legalism, and regime theory plus institutions can be fused into "institutionalised international governance."
+
+**Supporting ideas.**
+- Regime theory explains cooperation but lacks an institutional perspective; neo-functionalism supplies it.
+- The European Community illustrates institutionalised governance: states build institutions that then enable non-state participation and hierarchy.
+- Neither pure state bargaining nor automatic spillover alone fits the EC record.
+- The synthesis travels: any regime can be analyzed for its institutional depth.
+
 **1. What is "integration"?**
 Gehring treats integration as institutionalized international governance: the development of an international governing institution (like the EC) within the horizontally structured international system. Integration is both an institution established by member states and a polity with intra-institutional decision processes.
 

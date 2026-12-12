@@ -5,6 +5,15 @@ Butorina, Olga V., and Yuri A. Borko. 2022. "Benefits of Regional Integration: R
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content. (Note: North Star flags the page range S205-S112 as suspicious; the actual range is S105-S112.)
 
+**Central idea.**
+Economic gain is not an immanent property of regional integration: it does not occur at every stage and is not members' main attraction, so the concept of integration benefits must be redefined around strategic and positional goals.
+
+**Supporting ideas.**
+- Postwar Western Europe united for security and order reasons that cost-benefit analysis cannot capture.
+- Welfare effects barely influence the EU's strategic decisions; accounting logic misleads for political projects.
+- Members join to respond to the changing global order and strengthen their international position.
+- Benefits should be judged by protection and positioning, not just by trade and income figures.
+
 **1. What is "integration"?**
 A process that aims to help member states strengthen their international position and protect themselves from undesirable external influence. Butorina and Borko argue that economic gain is not an immanent property of regional integration: it does not occur at all stages and is neither its primary goal nor its driving force.
 

@@ -7,6 +7,15 @@ Söderbaum, Fredrik. 2009. "Comparative Regional Integration and Regionalism." I
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+A stocktaking of comparative regionalism: the field moved from the old wave of integration theory to a multidimensional "new regionalism," and its future lies in genuinely global comparison beyond Eurocentrism.
+
+**Supporting ideas.**
+- Wave one (1950s-60s) meant integration theory built around Europe; wave two (new regionalism) is comprehensive, multifaceted, and worldwide.
+- New regionalism covers economics, security, identity, and governance together, not trade alone.
+- Comparative regionalism is now the dominant trend, testing whether European concepts travel.
+- The open question is a regionalised world order: how far regions, not just states, run the system.
+
 **1. What is "integration"?**
 Both a process and an object of comparison. Regional integration/regionalism is the growth of regional institution-building since the mid-1980s (EU widening/deepening, ASEAN, ECOWAS, NAFTA, SADC, Mercosur). It is plural and multidimensional: formal and informal regional governance, state and non-state actors, regional networks across issue areas.
 

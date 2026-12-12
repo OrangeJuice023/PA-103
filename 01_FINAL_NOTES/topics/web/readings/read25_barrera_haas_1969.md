@@ -7,6 +7,15 @@ Barrera, Mario Etchechury, and Ernst B. Haas. 1969. "The Operationalization of S
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+A research note that makes neo-functionalist variables measurable, so that common markets, free trade associations, and limited regional arrangements can be compared for their relevance to building political communities.
+
+**Supporting ideas.**
+- Each background variable gets an observable indicator: GNP for size-power, intraregional trade ratios for transactions, and similar measures.
+- Perception of external dependence joins the older conditions as a fifth variable, covering passive and active outside pressures.
+- The payoff is intensive comparative study: same measures, many regions, testable claims.
+- The note feeds directly into Schmitter's formalized revised theory.
+
 **1. What is "integration"?**
 Treated as an empirically measurable phenomenon: regional integration broken into variables that can be operationalized and observed (a process to be measured, not assumed).
 

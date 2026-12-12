@@ -5,6 +5,15 @@ Galtung, Johan. 1968. "A Structural Theory of Integration." *Journal of Peace Re
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Integration is a process whereby two or more actors form one new actor, and the definition must be kept separate from its conditions and consequences; it comes in three types: territorial, organizational, and associational.
+
+**Supporting ideas.**
+- Organizational integration (shared institutions) and associational integration (social bonds and identity) complement each other and always satisfy some human needs.
+- Territorial integration depends on communication and tends to fade as communication increases.
+- Organizational crises can only be relieved by associational means, and vice versa.
+- The typology opens alternatives to redrawing maps: integrate organizations and associations instead.
+
 **1. What is "integration"?**
 A process whereby two or more actors form one new actor. Galtung insists on separating the definition from conditions and consequences: integration is the formation of a new actor, not the conditions that produce it or the outcomes that follow. Three types: territorial (merging territories), organizational (creating shared institutions), and associational (building social bonds/identity).
 

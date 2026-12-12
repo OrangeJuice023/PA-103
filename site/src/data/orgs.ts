@@ -46,7 +46,7 @@ export type Org = {
 };
 
 export const orgs: Org[] = [
-  { slug: 'eu', file: 'eu', acronym: 'EU', name: 'European Union', region: 'europe-atlantic', type: 'political', founded: 1993, foundedNote: 'Maastricht 1993; roots in 1951 and 1957', reporter: 'Martinez, Verbo', name_verified: true, readings: [1, 8, 14, 22] },
+  { slug: 'eu', file: 'eu', acronym: 'EU', name: 'European Union', region: 'europe-atlantic', type: 'political', founded: 1993, foundedNote: 'Maastricht 1993; roots in 1951 and 1957', reporter: 'Martinez, Verbo', name_verified: true, readings: [1, 8, 14, 22, 2, 4, 20], topicNote: 'eu_regional_integration', story: 'eu_story' },
   { slug: 'nato', file: 'nato', acronym: 'NATO', name: 'North Atlantic Treaty Organization', region: 'europe-atlantic', type: 'security', founded: 1949, reporter: 'Calope, Dumadag', name_verified: true, readings: [28, 29, 11], topicNote: 'nato_is_nato_dead', story: 'nato_story' },
   { slug: 'comecon', file: 'comecon', acronym: 'COMECON', name: 'Council for Mutual Economic Assistance', region: 'europe-atlantic', type: 'economic', founded: 1949, foundedNote: 'dissolved 1991', reporter: 'Montero', name_verified: true, readings: [4] },
   { slug: 'asean', file: 'asean', acronym: 'ASEAN', name: 'Association of Southeast Asian Nations', region: 'asia-pacific', type: 'political', founded: 1967, reporter: 'Gumobao', name_verified: true, readings: [7, 3, 11, 19] },

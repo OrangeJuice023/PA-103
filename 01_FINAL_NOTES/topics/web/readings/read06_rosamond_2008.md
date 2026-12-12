@@ -5,6 +5,15 @@ Rosamond, Ben. 2008. "Rethinking Classical Integration Theory." In *Regionalisat
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Giving up the EU as a static yardstick for comparison does not justify neglecting the theoretical legacy of EU studies: classical integration theory deserves rehabilitation for comparative regionalism.
+
+**Supporting ideas.**
+- The EU-studies toolkit (neo-functionalism and its critics) still illuminates regional projects elsewhere if adapted.
+- "Theoretical amnesia" wastes decades of concepts that new regionalism ends up rediscovering.
+- Classical theory should be a dialogue partner for new regionalism, not its discarded Other.
+- Comparing regions works best with traveling concepts, not with Europe as the fixed model.
+
 **1. What is "integration"?**
 Classical integration theory (neo-functionalism, transactionalism, federalism) studied European integration as a unique process. Rosamond rethinks this by situating it within broader global governance and regionalization debates, questioning the EU-centric assumptions of classical theory.
 

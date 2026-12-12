@@ -7,6 +7,15 @@ Gibb, Richard. 2009. "Regional Integration and Africa's Development Trajectory: 
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Western, Eurocentric market-integration meta-theories have produced a biased understanding of African regionalism; viewed through development theory and the neo-patrimonial state, with southern Africa as the case, expectations and reality sharply diverge.
+
+**Supporting ideas.**
+- Regional integration has anchored pan-African development strategy for fifty years, so the stakes of bad theory are high.
+- African practice is state-led and elitist, constrained by sovereignty norms the market model ignores.
+- Importing the European market-integration sequence misdiagnoses both problems and prospects.
+- Meta-theories must be rebuilt from African conditions rather than applied to them.
+
 **1. What is "integration"?**
 A process understood through Western/Euro-centric, market-led conceptions of regionalism — which the author argues produce a biased understanding of African regionalism and have, in practice, failed.
 

@@ -8,6 +8,15 @@ Hayward, Fred M. 1970. "Continuities and Discontinuities between Studies of Nati
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content. (Note: the course list dates this 1968; the journal record is Autumn 1970, vol. 24(4).)
 
+**Central idea.**
+National integration and international integration are similar phenomena that deserve a single common conceptualization, so the two separate literatures should cross-fertilize instead of ignoring each other.
+
+**Supporting ideas.**
+- Community-building processes work alike whether the units are regions in a state or states in a region.
+- The national-integration literature lacks conceptual and methodological rigor and can borrow from international studies.
+- A common framework with testable correlates would let findings cumulate across both levels.
+- The payoff is a joint research agenda rather than two parallel monologues.
+
 **1. What is "integration"?**
 A process amenable to a single common conceptualization across both national and international levels — political integration as nations/political units progressively take on collective attributes. National integration and regional/international integration are similar phenomena, not fundamentally different.
 

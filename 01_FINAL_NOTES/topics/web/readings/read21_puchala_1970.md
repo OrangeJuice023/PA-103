@@ -7,6 +7,15 @@ Puchala, Donald J. 1970. "International Transactions and Regional Integration." 
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+The controversy over transaction analysis resolves dialectically: counting flows is a useful technique for observing and describing integration, but it cannot by itself establish causality.
+
+**Supporting ideas.**
+- Early enthusiasts overstated what flow data could prove; early critics have now conceded its descriptive uses.
+- Transaction indicators reliably track social, economic, and political processes during integration.
+- Dense flows may be necessary for political integration but are never sufficient to produce it.
+- Survey data on publics and elites adds the missing link between flows and government decisions.
+
 **1. What is "integration"?**
 A multidimensional phenomenon/process, much more complex than early integration theory imagined. Regional integration is not one thing; transaction analysis fits some aspects but not others.
 

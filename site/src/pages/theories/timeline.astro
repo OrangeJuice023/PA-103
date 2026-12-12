@@ -15,7 +15,7 @@ const sorted = [...readings].sort((a, b) => a.year - b.year || a.num - b.num);
   <ul class="tl">
     {sorted.map((r) => (
       <li style={`--dot:${clusterBySlug(r.cluster).color}`}>
-        <span class="yr">{r.year}</span><a href={`/theories/readings/${r.slug}/`}>{r.author.split(',')[0]}: {r.title}</a>
+        <span class="yr">{r.year}</span><span class="num-badge">{r.num}</span><a href={`/theories/readings/${r.slug}/`}>{r.author.split(',')[0]}: {r.title}</a>
       </li>
     ))}
   </ul>

@@ -5,6 +5,15 @@ Warleigh-Lack, Alex. 2006. "Towards a Conceptual Framework for Regionalisation: 
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+The divide between "new" and "old" regionalism is exaggerated, so building a separate New Regionalist Approach was a mistake; one framework with "regionalisation" as its dependent variable can bridge new regionalism and classical integration theory.
+
+**Supporting ideas.**
+- Regionalisation means states explicitly adapting norms, policy-making, economies, and identity to align with and shape new collective regional priorities.
+- A definition plus typology of regionalisation gives both camps a shared thing to explain.
+- Classical integration theory was falsely set up as an Other for self-definition by the new school.
+- The bridge runs through international political economy, linking regionalism studies to broader IR theory.
+
 **1. What is "integration"?**
 Warleigh-Lack distinguishes "regionalisation" (the process of cooperation, integration, and cohesion creating a regional space) from "regionalism" (the policy/project of region-building). He argues the divide between "new" and "old" regionalism is exaggerated and that both are sub-divisions of the same paradigm.
 

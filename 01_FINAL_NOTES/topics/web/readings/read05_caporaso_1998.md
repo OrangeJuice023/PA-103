@@ -5,6 +5,15 @@ Caporaso, James A. 1998. "Regional Integration Theory: Understanding Our Past an
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+A stocktaking of European integration studies (from the Laguna Beach project) organized around three themes: the growing institutionalization of the European Community, the changing relevance of different theories over time, and the state of the theoretical debate about where the EU is headed.
+
+**Supporting ideas.**
+- Institutions matter more as integration deepens: rules and supranational bodies increasingly shape outcomes.
+- No single theory wins permanently; different theories fit different phases of the integration process.
+- Supranational governance emerges as the research program for explaining institutionalized Europe.
+- Looking backward (what the classics got right) is the way to anticipate the field's future.
+
 **1. What is "integration"?**
 A process of institutionalization of the European Community/EU. Caporaso treats integration as a long-term process of institution-building in which the EU has moved from a loose association toward deeper governance structures.
 

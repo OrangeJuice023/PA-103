@@ -5,6 +5,15 @@ Schmitter, Philippe C. 1970. "A Revised Theory of Regional Integration." *Intern
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Neo-functionalism must be revised and formalized: integration moves through cycles of crisis, contradiction, and strategic actor choice, producing many possible outcomes, not automatic spillover.
+
+**Supporting ideas.**
+- Actors choose from a strategy menu: spillover, spill-around, spill-back, buildup, retrench, muddle-about, and encapsulation.
+- Outcomes vary along two dimensions: the scope of joint tasks and the level of regional authority.
+- Endogenous contradictions (uncertainty, issue interdependence) and exogenous ones (external dependence) drive the cycles.
+- Crises are engines of the process, especially at the start and at qualitative turning points.
+
 **1. What is "integration"?**
 A process in which national units come to share part or all of their decisional authority with an emerging international organization. Schmitter formalizes integration theory by specifying the conditions, actors' strategies, and contradictions involved.
 

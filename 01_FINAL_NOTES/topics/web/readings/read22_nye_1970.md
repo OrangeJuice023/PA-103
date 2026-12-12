@@ -8,6 +8,15 @@ Nye, Joseph S. 1970. "Comparing Common Markets: A Revised Neo-Functionalist Mode
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Academic neo-functionalism was built from 1950s Western Europe and must be revised for comparison: a model with explicit process mechanisms and scope conditions, tested on common markets including developing regions.
+
+**Supporting ideas.**
+- Seven process mechanisms drive or stall integration, from functional linkage and rising transactions to elite socialization and coalition formation.
+- Scope conditions decide where the model applies: economic equality, complementary elite values, societal pluralism, and state capacity.
+- Integration outside Europe looks sporadic and conflictual rather than smooth and automatic.
+- Comparing the EEC with Latin American and other markets exposes the original model's Eurocentric limits.
+
 **1. What is "integration"?**
 A process: neo-functionalist integration in which states assign supranational responsibility for a limited task, producing spillover into interdependent activities and wider regional authority, potentially ending in political integration. A revised model applied to common markets across regions.
 

@@ -8,6 +8,15 @@ Börzel, Tanja A., and Thomas Risse. 2019. "Grand Theories of Integration and th
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Grand theories built from Europe (neo-functionalism, liberal intergovernmentalism) privilege economic interdependence and travel poorly: mapping intra-regional trade against regionalism's density worldwide shows economics alone cannot explain it.
+
+**Supporting ideas.**
+- Outside Europe, security interdependence often drives regionalism more than trade does.
+- European models diffuse but get localized: selective adoption and transformation, not copying.
+- Institutional design (strong supranationalism versus loose forums) tracks regional identity narratives.
+- The comparative regionalism agenda must theorize from many regions, not export one.
+
 **1. What is "integration"?**
 A process: the pooling and delegating of authority in regional institutions; multidimensional, understood comparatively across world regions rather than as a European-only endpoint.
 

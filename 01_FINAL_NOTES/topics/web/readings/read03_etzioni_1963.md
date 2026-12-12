@@ -5,6 +5,15 @@ Etzioni, Amitai. 1963. "The Epigenesis of Political Communities at the Internati
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Political communities grow epigenetically: by accumulating new functions over time, with collective performance, power, and communication capabilities growing together.
+
+**Supporting ideas.**
+- Epigenesis (accumulation of functions) replaces differentiation as the model of social change; integration starts in one sector and adds others in sequence.
+- "Halfway integration" (states delegate some areas but keep sovereignty, like the EU) differs from "full integration" (complete political unification).
+- New functions can outrun collective control: the community gains jobs faster than the power to enforce them.
+- Community rests on shared values and identity, not just transactions or bargains.
+
 **1. What is "integration"?**
 A process of political community-building: "supranational unification" in which states move from separate political communities toward a higher-level union. Etzioni distinguishes "halfway integration" (like the EU, where states keep sovereignty in some areas but delegate in others) from "full integration" (complete political unification).
 

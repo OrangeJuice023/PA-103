@@ -5,6 +5,15 @@ Hansen, Roger D. 1969. "Regional Integration: Reflections on a Decade of Theoret
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+After a decade of Deutsch- and Haas-inspired theory, achievements are debatable: the field explains integration from inside the region only, ignores superpowers and the global economy, and cannot travel to developing countries.
+
+**Supporting ideas.**
+- Theory over-relies on processes internal to the region and stays silent on external actors and power asymmetries.
+- Distribution crises are normal in integration settings and cause "instant politicization," worst in less developed countries.
+- Europe coped through package-deal bargaining styles that developing regions cannot copy.
+- Europe-versus-Central-America and East-Africa comparisons set the scope conditions neo-functionalism lacks.
+
 **1. What is "integration"?**
 Hansen reviews a decade of integration theory and finds a gap between theory and political reality. Integration theory explains or predicts regional integration almost exclusively on the basis of processes internal to the region, ignoring external factors (superpowers, global economy). Theory is also relatively silent about the role of superpowers.
 

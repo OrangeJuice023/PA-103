@@ -7,6 +7,15 @@ Clark, Mark T. 1995. "The Trouble with Collective Security." *Orbis* 39(2): 237-
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+The post-Gulf War revival of collective security is theoretically unsound: without addressing deep conceptual flaws, collective security cannot serve as a reliable instrument of policy.
+
+**Supporting ideas.**
+- The idea returned with Bush's "new world order" pitch to the UN and Clinton-era multilateralism after the Cold War.
+- Contribution logic fails: states will not reliably supply troops and treasure against aggression on principle alone.
+- Flaws in the theory translate directly into policy failures, as Gulf War coalition politics and UN peacekeeping show.
+- Enforcement needs what collective security assumes away: shared threat perception and great-power agreement.
+
 **1. What is "integration"?**
 Collective security as both an idea and an instrument of national-security policy — states agreeing that an attack on one is an attack on all, enforced collectively (not economic/political integration per se, but security-based cooperation among states).
 

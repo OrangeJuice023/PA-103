@@ -5,6 +5,15 @@ Stone Sweet, Alec, and Wayne Sandholtz. 1997. "European Integration and Supranat
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+European integration is provoked and sustained by causal connections between three factors: transnational exchange, supranational organization, and EC rule-making.
+
+**Supporting ideas.**
+- Rising cross-border transactions pressure governments to make common rules, which empowers supranational bodies, which enable more exchange.
+- Policy sectors migrate from national to intergovernmental to supranational governance at different speeds.
+- Supranational law and courts lock in integration beyond what member governments originally intended.
+- The triangle explains variation: domains with dense exchange supranationalize fastest.
+
 **1. What is "integration"?**
 A process in which national governance gives way to supranational governance: the competence of the EC to make binding rules in a given policy sector. Integration is provoked and sustained by causal connections between three factors: transnational exchange, supranational organization, and EC rule-making.
 

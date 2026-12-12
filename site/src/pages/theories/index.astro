@@ -2,9 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PillarTabs from '../../components/PillarTabs.astro';
 import { theoryTabs } from '../../data/tabs';
-import ClusterLists from '../../components/ClusterLists.astro';
 import { readings } from '../../data/readings';
-import { clusters } from '../../data/clusters';
+import { clusterBySlug } from '../../data/clusters';
 ---
 <BaseLayout title="Theories" pillar="theories" crumbs={[{ label: 'Theories' }]}>
   <h1>Theories of regional integration</h1>
@@ -20,6 +19,19 @@ import { clusters } from '../../data/clusters';
     <li>How is it measured or tested?</li>
     <li>Which author does it build on or argue against?</li>
   </ol>
-  <h2>The {clusters.length} clusters</h2>
-  <ClusterLists />
+  <h2>All {readings.length} readings in number order</h2>
+  <p class="lead" style="font-size:1rem">Same numbering as the sidebar. Prefer clusters? See the <a href="/theories/clusters/">By cluster</a> tab.</p>
+  <ul class="rows">
+    {[...readings].sort((a, b) => a.num - b.num).map((r) => (
+      <li>
+        <a href={`/theories/readings/${r.slug}/`}>
+          <span class="num-badge">{r.num}</span>
+          <span class="t"><b>{r.author.split(',')[0]} ({r.year})</b><span><span class="dot" style={`--dot:${clusterBySlug(r.cluster).color}`}></span>{clusterBySlug(r.cluster).name} &middot; {r.title}</span></span>
+          {r.notes === 'web' && <span class="tag">WEB</span>}
+          {r.story && <span class="tag story">Story</span>}
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    ))}
+  </ul>
 </BaseLayout>

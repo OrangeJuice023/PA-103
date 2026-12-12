@@ -7,6 +7,15 @@ Tarzi, Shah M. 1997. "The Dilemma of Collective Security: A Theoretical Critique
 
 **Status:** WEB — outside research, not from class slides. Do not present as professor content.
 
+**Central idea.**
+Starting from the Realist critique, collective security faces a dilemma: the operating principles a working system requires cannot be made to function on a global basis in the contemporary world.
+
+**Supporting ideas.**
+- Conceptual problems pile up: defining aggression, assigning response, and sustaining commitment among sovereign states.
+- A workable system would need operating principles (universality, automaticity, shared burden) the real world withholds.
+- Great-power congruence is the prerequisite collective security needs but cannot itself create.
+- The verdict is global: regional or hegemonic variants may work, but universal collective security cannot.
+
 **1. What is "integration"?**
 Collective security as a theoretical framework for security cooperation among states — a conceptual/institutional form of integration aimed at mutual security without reliance on unilateral power balancing.
 

@@ -10,7 +10,7 @@ import { clusters, clusterBySlug } from '../../../data/clusters';
   <PillarTabs tabs={theoryTabs} />
   <div class="filters">
     <label>Cluster <select id="f-cluster"><option value="">All</option>{clusters.map((c) => <option value={c.slug}>{c.name}</option>)}</select></label>
-    <label>Part <select id="f-part"><option value="">All</option><option value="class">Covered in class (1-18)</option><option value="not-yet">Not presented (19-29)</option></select></label>
+    <label>Part <select id="f-part"><option value="">All</option><option value="class">Covered in class</option><option value="not-yet">Not presented yet</option></select></label>
     <label>Notes <select id="f-notes"><option value="">All</option><option value="web">WEB</option><option value="slides">Class material</option></select></label>
   </div>
   <div class="tbl-wrap">

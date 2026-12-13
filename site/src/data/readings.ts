@@ -1,6 +1,6 @@
 import type { ClusterSlug } from './clusters';
 
-// Numbers follow 00_NORTH_STAR.md: 1-18 = A1 (covered in class), 19-29 = A2 (not presented yet).
+// Numbers follow 00_NORTH_STAR.md (A1 = 1-18, A2 = 19-29). `covered` tracks actual class presentations and can cross the A1/A2 line.
 // `notes` says where our note came from: class slides, the reviewer PDF, or outside research.
 export type Reading = {
   num: number;
@@ -37,7 +37,7 @@ export const readings: Reading[] = [
   { num: 17, slug: 'nye-1968', author: 'Nye, Joseph S.', year: 1968, title: 'Comparative Regional Integration: Concept and Measurement', cluster: 'critique-and-measurement', covered: 'class', notes: 'slides', topicNote: 'nye_disaggregation_1968', story: 'nye_1968_story' },
   { num: 18, slug: 'mattli-1999', author: 'Mattli, Walter', year: 1999, title: 'Explaining Regional Integration Outcomes', cluster: 'institutions-and-governance', covered: 'class', notes: 'slides', topicNote: 'mattli_demand_supply', story: 'mattli_story' },
   { num: 19, slug: 'soderbaum-2009', author: 'Soderbaum, Fredrik', year: 2009, title: 'Comparative Regional Integration and Regionalism', cluster: 'crisis-and-new-regionalism', covered: 'not-yet', notes: 'web', story: 'soderbaum_story' },
-  { num: 20, slug: 'lindberg-1970', author: 'Lindberg, Leon N.', year: 1970, title: 'Political Integration as a Multidimensional Phenomenon Requiring Multivariate Measurement', cluster: 'neo-functionalism', covered: 'not-yet', notes: 'slides', topicNote: 'lindberg_multidimensional', story: 'lindberg_story' },
+  { num: 20, slug: 'lindberg-1970', author: 'Lindberg, Leon N.', year: 1970, title: 'Political Integration as a Multidimensional Phenomenon Requiring Multivariate Measurement', cluster: 'neo-functionalism', covered: 'class', notes: 'slides', topicNote: 'lindberg_multidimensional', story: 'lindberg_story' },
   { num: 21, slug: 'puchala-1970', author: 'Puchala, Donald J.', year: 1970, title: 'International Transactions and Regional Integration', cluster: 'transactionalism', covered: 'not-yet', notes: 'web', story: 'puchala_1970_story' },
   { num: 22, slug: 'nye-1970', author: 'Nye, Joseph S.', year: 1970, title: 'Comparing Common Markets: A Revised Neo-Functionalist Model', cluster: 'neo-functionalism', covered: 'not-yet', notes: 'web', story: 'nye_1970_story' },
   { num: 23, slug: 'hayward-1970', author: 'Hayward, F. M.', year: 1970, title: 'Continuities and Discontinuities between Studies of National and International Political Integration', cluster: 'critique-and-measurement', covered: 'not-yet', notes: 'web', story: 'hayward_story' },

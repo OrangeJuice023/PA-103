@@ -40,10 +40,15 @@ Nye says integration works exactly the same way. Trade between neighbors can be 
 - *SIm vs SIe:* ordinary people mixing vs elites networking. Elite deals without mass contact is a thin society.
 - *PI1 vs PI2:* strong offices on paper vs governments actually deciding together. Beautiful headquarters can coexist with zero joint decisions.
 
-## Practice questions
+## Common questions
 
-1. Why is "did integration rise or fall?" a bad question? Give the trade-up/politics-down example.
-2. What are EIt and EIs, in one line each?
-3. Why split social integration into mass and elite?
-4. List PI1-PI4 with one indicator each.
-5. Why does Nye study regions outside Europe?
+1. **Why is "did integration rise or fall?" a bad question?**
+   Subtypes can move opposite ways (trade up, joint decisions down), so one number hides the real pattern.
+2. **What are EIt and EIs, in one line each?**
+   EIt is the intraregional export share (trade dependence); EIs is joint services over GNP (jointly run activity).
+3. **Why split social integration into mass and elite?**
+   Ordinary mixing (tourists, migrants) and elite networking (officials, experts) can diverge; elite deals alone make a thin society.
+4. **List PI1-PI4 with one indicator each.**
+   Institutions (budget and legal powers), policy (jointly decided sectors), attitudes (willingness to bear costs), security community (absence of expected violence).
+5. **Why does Nye study regions outside Europe?**
+   To avoid assuming Europe's report card is universal; East Africa and Central America test the framework.

@@ -56,10 +56,15 @@ The authors graded their own area (the US, Canada, Western/Southern Europe): **n
 - *Amalgamation* (merging governments) is not the same as *integration* (becoming a community). Either can happen without the other.
 - Deutsch measures with history and transactions, not with constitutions. That is why Haas calls this the **communications pretheory**.
 
-## Practice questions
+## Common questions
 
-1. Define a security community in one sentence.
-2. Give one example each of amalgamated and pluralistic integration, plus one case of amalgamation without integration.
-3. Name three popular beliefs the authors reject.
-4. Why is pluralism easier than amalgamation?
-5. What grade did the authors give the North Atlantic Area, and what was missing?
+1. **Define a security community in one sentence.**
+   A group with a sense of community plus institutions strong enough to assure dependable expectations of peaceful change.
+2. **Give the three 2x2 examples.**
+   Amalgamated: the USA. Pluralistic: Norway-Sweden (or US-Canada). Amalgamation without integration: the Habsburg Empire in 1914.
+3. **Name three popular beliefs the authors reject.**
+   Any three: modernization auto-integrates, amalgamation snowballs, size brings responsiveness, coercion must start it, balance of power is required.
+4. **Why is pluralism easier than amalgamation?**
+   Fewer essentials (values, responsiveness, predictability), no merged government needed, and sovereignty stays intact.
+5. **What grade did the North Atlantic Area get?**
+   Not integrated, but 8 of 14 conditions favorable; mutual responsiveness was the missing piece.

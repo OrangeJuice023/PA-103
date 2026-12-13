@@ -74,10 +74,17 @@ Careful with numbers: the "75% of customs duties went to the EU budget (2024)" i
 - *Penetrativeness vs compliance:* did behavior change vs were the rules followed.
 - *Feedback vs its direction:* a review shows feedback happened; it does not show which direction.
 
-## Practice questions
-1. State Lindberg's central argument in one sentence.
-2. Is "3-4-3" Lindberg's name for his framework?
-3. Why can national implementation still mean strong integration?
-4. Why does a new haze roadmap not automatically prove spillover?
-5. Why does Lindberg warn against adding the ten scores?
-6. Why is a signed agreement not proof of leadership?
+## Common questions
+
+1. **State Lindberg's central argument in one sentence.**
+   Political integration is an evolving collective decision-making system best studied through a profile of ten properties, not one score.
+2. **Is "3-4-3" Lindberg's name for his framework?**
+   No, it is just a memory trick grouping level (3), activators (4), and consequences (3).
+3. **Why can national implementation still mean strong integration?**
+   Because national officials applying binding common rules (EU customs) shows authority moved up even if hands stayed local.
+4. **Why does a new haze roadmap not prove spillover?**
+   It shows feedback happened, but spillover requires proving collective decision-making itself expanded.
+5. **Why not add the ten scores?**
+   One number hides the pattern: broad-but-shallow and narrow-but-deep systems would look identical.
+6. **Why is a signed agreement not proof of leadership?**
+   Leadership needs evidence of who pushed and gathered support; a signature alone shows neither.

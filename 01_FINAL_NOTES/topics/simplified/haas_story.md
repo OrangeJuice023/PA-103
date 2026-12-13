@@ -2,6 +2,10 @@
 
 *Full note: [haas_pretheorizing.md](../haas_pretheorizing.md). Analogies below are for studying; the claims come from the class slides.*
 
+## The one idea
+
+**Fifteen years of research produced facts without theory, because nobody agrees on what successful integration even is.** Name the missing finish line first, then measure.
+
 ## The story
 
 After World War II, Europe's countries started joining up, **voluntarily**, no force involved. Social scientists got excited: how does a bunch of proud, sovereign countries end up "mingling and merging"? And will it work in other parts of the world too?
@@ -63,9 +67,15 @@ He proposes computer simulations to force people to state their assumptions, and
 - *Empirical generalization* is a true finding that is not part of a bigger theory.
 - *Dependent variable* is the outcome you are trying to explain. Here it is "what is successful integration?".
 
-## Practice questions
-1. Why does Haas call his own field's findings a "mixed bag"?
-2. Name the three pretheories and each one's finish line.
-3. Why can findings from different approaches not be added together?
-4. What are the two layers of Haas's fix?
-5. Why might the "imaginary" dependent variable still be useful?
+## Common questions
+
+1. **Why does Haas call the findings a "mixed bag"?**
+   Thirteen solid findings sit at mismatched abstraction levels, unranked and unconnected, like puzzle pieces from different puzzles.
+2. **Name the three pretheories and each one's finish line.**
+   Federalist (federal union), communications (security community), neo-functionalist (political community).
+3. **Why can't findings be added together?**
+   No shared dependent variable: each tradition measured a different finish line, so results are nonadditive.
+4. **What are the two layers of Haas's fix?**
+   Three heuristic terminal conditions (regional state, commune, asymmetrical overlap) plus authority-legitimacy transfer as the measuring stick.
+5. **Why might an "imaginary" dependent variable still help?**
+   It gives researchers one shared ruler and forces explicit judgment calls instead of hidden ones.

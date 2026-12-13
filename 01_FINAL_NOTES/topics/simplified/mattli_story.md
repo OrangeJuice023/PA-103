@@ -43,10 +43,15 @@ Mattli grades history's blocs on a 2x2 grid: demand high or low, supply strong o
 - *The two supply conditions:* the **referee** (weak condition: monitoring + enforcement) vs the **paymaster** (strong condition: standard-setter + compensator). The EU had both.
 - *Government opportunism* is a **hazard** on the demand side (why firms fear), not a supply condition.
 
-## Practice questions
+## Common questions
 
-1. What are Mattli's two non-negotiables?
-2. Name one gain and three hazards on the demand side.
-3. Why does crisis, not prosperity, make politicians supply integration?
-4. What are commitment institutions, and what is the EU example?
-5. State all three critiques in one line each.
+1. **What are Mattli's two non-negotiables?**
+   Demand (market actors lobbying for external safeguards) and supply (politicians providing commitment institutions plus paymaster leadership).
+2. **Name one gain and three hazards on the demand side.**
+   Gain: economies of scale (or comparative advantage, FDI). Hazards: macro uncertainty, ex post opportunism, government opportunism.
+3. **Why does crisis, not prosperity, make politicians supply integration?**
+   Prosperity lets leaders collect lobby rents; crisis threatens electoral survival and overrides the lobbies.
+4. **What are commitment institutions, and what is the EU example?**
+   Centralized monitoring plus third-party enforcement with direct firm access. Example: the European Court of Justice.
+5. **State all three critiques in one line each.**
+   Crisis paradox (crises can destroy too), business bias (only big firms count), leader-or-bully (paymasters can dominate).

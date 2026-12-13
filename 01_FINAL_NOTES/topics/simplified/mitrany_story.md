@@ -47,10 +47,15 @@ If borders matter less, "security" stops meaning "guarding territory" and starts
 - *Form vs performance:* what a country's system looks like vs what it actually does abroad. Only the second counts for membership.
 - *Mitrany vs Haas:* both like cooperation, but Haas adds **spillover toward political union** as a goal. Mitrany has no finish line; the work is the point.
 
-## Practice questions
+## Common questions
 
-1. What is a "working peace", and what is it contrasted with?
-2. What does Mitrany mean by inanition?
-3. Why do continental and ideological federations fail?
-4. Explain "function first" with the water-pump story or the TVA.
-5. How does Mitrany redefine security?
+1. **What is a "working peace", and what is it contrasted with?**
+   Peace built through continuous practical cooperation, contrasted with a "protected peace" merely guarded by agreements.
+2. **What does Mitrany mean by inanition?**
+   Starvation from lack of real common activity: the League failed for having rules but almost nothing useful done together.
+3. **Why do continental and ideological federations fail?**
+   Geography is not unity (blocs breed rivalry), and beliefs differ within countries and change over time.
+4. **Explain "function first."**
+   Find the shared job, then build the agency that fits it (fix the pump, then form the water committee), instead of designing governments first.
+5. **How does Mitrany redefine security?**
+   From guarding physical territory to protecting undisturbed everyday social life.

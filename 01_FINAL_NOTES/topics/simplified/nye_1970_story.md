@@ -48,10 +48,15 @@ Outside Europe, integration is **sporadic and conflictual**: bursts of progress,
 - *Nye 1970 vs Nye 1965:* 1965 asks whether economic unity **automatically** triggers political unity (answer: no, catalysts matter); 1970 builds the **replacement model**.
 - *Process mechanisms vs scope conditions:* the seven are **what moves** integration; the four decide **where the model works**. Do not swap them.
 
-## Practice questions
+## Common questions
 
-1. Why must academic neo-functionalism be revised before comparing common markets?
-2. Name all seven process mechanisms with a one-line example each.
-3. What are the four scope conditions, and what fails when each is missing?
-4. What is the difference between inherent and deliberate linkage?
-5. Why is "sporadic and conflictual" a finding, not just a complaint?
+1. **Why must academic neo-functionalism be revised before comparing common markets?**
+   It was built from 1950s Western Europe, so its mechanisms and conditions must be made explicit before testing elsewhere.
+2. **Name all seven process mechanisms.**
+   Functional linkage, rising transactions, deliberate linkage and coalitions, elite socialization, regional group formation, ideological appeal, external actors.
+3. **What are the four scope conditions?**
+   Economic equality, complementary elite values, societal pluralism, and capable states.
+4. **What is the difference between inherent and deliberate linkage?**
+   Inherent linkage comes from the tasks' technical nature; deliberate linkage is consciously created by politicians.
+5. **Why is "sporadic and conflictual" a finding?**
+   Because it replaces the assumed smooth automatic path with the empirically observed stop-start pattern outside Europe.

@@ -74,10 +74,17 @@ Economic integration looks like it is about things: tariffs, goods, money. But t
 - *Common market vs economic union:* common market frees movement of factors; economic union adds **policy harmonization**.
 - *Trade creation vs diversion:* from a costlier producer to a cheaper member vs from a cheaper outsider to a costlier member.
 
-## Practice questions
-1. Two ways Balassa defines integration?
-2. Why does an FTA need rules of origin and a customs union does not?
-3. Give one example each of trade creation and trade diversion.
-4. Why is "Is ASEAN integrated?" a bad question?
-5. What does a country give up when it shares a currency?
-6. When does economics become governance?
+## Common questions
+
+1. **What are Balassa's two definitions of integration?**
+   A process (measures abolishing discrimination between national economies) and the resulting state of affairs (that discrimination gone).
+2. **Why does an FTA need rules of origin and a customs union does not?**
+   FTA members keep different external tariffs, so goods could sneak in through the lowest-tariff member; one shared tariff removes the back door.
+3. **Give one example each of trade creation and trade diversion.**
+   Creation: buying shirts from a cheaper member instead of a costlier local maker. Diversion: buying costlier member shirts because the cheaper outsider faces the shared tariff.
+4. **Why is "Is ASEAN integrated?" a bad question?**
+   ASEAN is deep on some dimensions and shallow on others; integration is a set of depths, not a yes-or-no.
+5. **What does a country give up with a shared currency?**
+   Its own monetary policy: one interest rate must fit booms and recessions at once (asymmetric shocks).
+6. **When does economics become governance?**
+   Early: every surrendered decision (tariffs, movement, money) creates a who-decides problem, not just at the last stage.

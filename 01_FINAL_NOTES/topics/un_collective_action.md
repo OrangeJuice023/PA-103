@@ -1,6 +1,6 @@
 # United Nations: Class Report on Collective Action Limits
 
-Organization: United Nations (not on the North Star student-report list; added because the class raw notes cover it as the collective-security comparison case). Status: `DRAFT`.
+Organization: United Nations (not on the North Star student-report list; added because the class raw notes cover it as the collective-security comparison case). Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/PA 103 raw notes .pdf`, pp.16-33. Text: `00_RAW_SOURCES/_extracted/PA_103_raw_notes.txt`. Page cites are PDF pages. This is class material; it complements the outside-research note on the same page.
 

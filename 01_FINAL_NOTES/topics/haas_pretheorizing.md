@@ -1,6 +1,6 @@
 # Haas, Ernst B. (1970): The Study of Regional Integration: Reflections on the Joy and Anguish of Pretheorizing
 
-*International Organization*. Cluster: Neo-functionalism, Critique/measurement. North Star A1 #1. Status: `DRAFT`.
+*International Organization*. Cluster: Neo-functionalism, Critique/measurement. North Star A1 #1. Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/PA 103 - Haas The Joys and Anguish of Pretheorzing (1).pdf`: a 37-slide class presentation by Joshka Uriel G. Agaloos and Rhon Andre P. Montero (PA 103 MRU), not Haas's text. Text: `00_RAW_SOURCES/_extracted/PA_103_-_Haas_The_Joys_and_Anguish_of_Pretheorzing_(1).txt`. Page cites are slide numbers.
 

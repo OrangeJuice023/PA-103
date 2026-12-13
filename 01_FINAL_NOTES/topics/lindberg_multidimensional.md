@@ -1,6 +1,6 @@
 # Lindberg, Leon N. (1970): Political Integration as a Multidimensional Phenomenon Requiring Multivariate Measurement
 
-*International Organization* 24(4), 648-731. Cluster: Neo-functionalism and Critique/measurement. Status: `DRAFT`.
+*International Organization* 24(4), 648-731. Cluster: Neo-functionalism and Critique/measurement. Status: `DONE`.
 (In the North Star this is A2 #20, marked `WEB`. A class study guide exists, so the main source is now the guide. See `web/readings/read20_lindberg_1970.md` for the earlier web draft.)
 
 **Source:** `00_RAW_SOURCES/Lindberg_PA103_Study_Guide.pdf` (class study guide, 18 pages). Text: `00_RAW_SOURCES/_extracted/Lindberg_PA103_Study_Guide.txt`. Page cites are guide pages; article pages are Lindberg's printed pagination as the guide gives them.

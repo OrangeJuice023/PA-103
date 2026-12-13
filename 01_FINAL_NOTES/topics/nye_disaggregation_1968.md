@@ -1,6 +1,6 @@
 # Nye, Joseph S. (1968): Comparative Regional Integration: Concept and Measurement
 
-Cluster: Critique and measurement (North Star A1 #17). Status: `DRAFT`.
+Cluster: Critique and measurement (North Star A1 #17). Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/PA 103 raw notes .pdf`, pp.136-155: class slides on Nye 1968. Text: `00_RAW_SOURCES/_extracted/PA_103_raw_notes.txt`. Page cites are PDF pages.
 

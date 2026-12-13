@@ -26,7 +26,7 @@ const sorted = [...orgs].sort((a, b) => a.acronym.localeCompare(b.acronym));
             <td>{regionBySlug(o.region).name}</td>
             <td>{typeBySlug(o.type).name}</td>
             <td>{o.reporter}</td>
-            <td>{o.name_verified ? 'WEB draft' : 'TODO: name unverified'}</td>
+            <td>{!o.name_verified ? 'TODO: name unverified' : o.topicNote ? 'Class report (DONE)' : 'WEB draft'}</td>
             <td>{o.presented ? 'Yes' : '—'}</td>
           </tr>
         ))}

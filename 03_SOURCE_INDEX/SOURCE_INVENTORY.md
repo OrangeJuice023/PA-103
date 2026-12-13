@@ -1,6 +1,6 @@
 # Source Inventory — PA 103
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ## Raw sources processed
 
@@ -13,6 +13,8 @@ Last updated: 2026-12-12
 | NATO_Calope&Dumadag.pdf | Downloads (too large to commit; extracted text committed) | 26 | Group report slides on NATO (Calope and Dumadag) | EXTRACTED 2026-12-11 | topics/nato_is_nato_dead.md |
 | MATTLI_Explaining Regional Integration Outcomes.pdf | Downloads (too large to commit; extracted text committed) | 15 | Class slides on Mattli 1999 | EXTRACTED 2026-12-11 | topics/mattli_demand_supply.md |
 | European Union Regional Integration.pptx.pdf | 00_RAW_SOURCES/ | 23 | Group report slides on the EU (Verbo and Martinez) | EXTRACTED 2026-12-12, joined into page paragraphs | topics/eu_regional_integration.md |
+| Nile Basin Initiative - PA 103.pdf | 00_RAW_SOURCES/ | 2 | NBI report (Corado); a second copy with an added byline exists in Downloads and was not archived | EXTRACTED 2026-12-13, joined into page paragraphs | topics/nile_basin_class_report.md |
+| PA103_Nile_Basin_Reflection_Updated.pdf (+ .docx original) | 00_RAW_SOURCES/ | 1 | Polished NBI reflection by Corado for PA 103; primary source for the class report | EXTRACTED 2026-12-13 | topics/nile_basin_class_report.md |
 
 Extracted text: `00_RAW_SOURCES/_extracted/*.txt`, one file per PDF, with `===== PAGE n =====` markers. Extracted with Python `pypdf` (no OCR). The 2026-12-11 files were additionally joined from word-per-line output into one paragraph per page for readability. The extracted files are derived copies; the PDFs remain the source of truth.
 

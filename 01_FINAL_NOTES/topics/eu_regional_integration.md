@@ -1,6 +1,6 @@
 # EU: Class Report on Regional Integration Dynamics, Theories, and Contemporary Issues (Verbo and Martinez)
 
-Organization: EU (North Star Part B, reporters Martinez, Verbo). Status: `DRAFT`.
+Organization: EU (North Star Part B, reporters Martinez, Verbo). Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/European Union Regional Integration.pptx.pdf` (23 group-report slides by Renjie Miller Verbo and Mark Joshua Martinez). Text: `00_RAW_SOURCES/_extracted/European_Union_Regional_Integration.txt`. Slide cites below are deck pages. This is class/group-report material; it complements the outside-research note on the same page.
 

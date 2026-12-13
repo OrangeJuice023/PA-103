@@ -1,6 +1,6 @@
 # Deutsch, Karl W., et al. (1957): Political Community and the North Atlantic Area
 
-Cluster: Transactionalism (North Star A1 #11). Status: `DRAFT`.
+Cluster: Transactionalism (North Star A1 #11). Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/PA 103 raw notes .pdf`, pp.34-135: class slides on *Political Community and the North Atlantic Area: International Organization in the Light of Historical Experience* (full author list on p.34: Deutsch, Burrell, Kann, Lee, Lichterman, Lindgren, Loewenheim, Van Wagenen). Text: `00_RAW_SOURCES/_extracted/PA_103_raw_notes.txt`. Page cites are PDF pages.
 

@@ -1,6 +1,6 @@
 # Balassa, Bela (1961): The Theory of Economic Integration
 
-Cluster: Economic integration (North Star A1 #4). Status: `DRAFT`.
+Cluster: Economic integration (North Star A1 #4). Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/Balassa_Reviewer_PA103.pdf` (a PA 103 reviewer, 8 pages, not the book itself). Text: `00_RAW_SOURCES/_extracted/Balassa_Reviewer_PA103.txt`. Page cites below are PDF pages.
 

@@ -1,6 +1,6 @@
 # League of Nations: Class Report on the Failure of Collective Security
 
-Organization: League of Nations (North Star Part B, reporter Antolin). Status: `DRAFT`.
+Organization: League of Nations (North Star Part B, reporter Antolin). Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/PA 103 raw notes .pdf`, pp.1-15. Text: `00_RAW_SOURCES/_extracted/PA_103_raw_notes.txt`. Page cites are PDF pages. This is class/group-report material; it complements the outside-research note on the same page.
 

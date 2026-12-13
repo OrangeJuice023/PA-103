@@ -1,6 +1,6 @@
 # NATO: Class Report "Is NATO Dead?" (Calope and Dumadag)
 
-Organization: NATO (North Star Part B, reporters Calope, Dumadag). Status: `DRAFT`.
+Organization: NATO (North Star Part B, reporters Calope, Dumadag). Status: `DONE`.
 
 **Source:** `NATO_Calope&Dumadag.pdf` (26 group-report slides; PDF kept in Downloads, extracted text in `00_RAW_SOURCES/_extracted/NATO_Calope_Dumadag.txt`) and the condensed version in `00_RAW_SOURCES/PA 103 raw notes .pdf`, pp.213-218. Slide cites below are deck pages. This is class/group-report material; it complements the outside-research note on the same page.
 

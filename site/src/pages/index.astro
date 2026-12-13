@@ -57,7 +57,7 @@ const classTopics = readings.filter((r) => r.notes !== 'web').length + orgs.filt
   <div class="facts">
     <div class="fact"><b>{readings.length - fromWeb}</b><span>readings with notes from class material</span></div>
     <div class="fact"><b>{fromWeb}</b><span>readings with outside research (WEB)</span></div>
-    <div class="fact"><b>{verified}</b><span>organization drafts ({orgs.length - verified} placeholders with unconfirmed names)</span></div>
+    <div class="fact"><b>{verified}</b><span>organization notes ({orgs.length - verified} placeholders with unconfirmed names)</span></div>
     <div class="fact"><b>{classTopics}</b><span>topics verified from class sources (<a href="/verified/">see list</a>)</span></div>
   </div>
 </BaseLayout>

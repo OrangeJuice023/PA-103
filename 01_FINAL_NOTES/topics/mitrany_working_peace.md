@@ -1,6 +1,6 @@
 # Mitrany, David (1966): A Working Peace System
 
-Cluster: Functionalism (North Star A1 #2). Status: `DRAFT`.
+Cluster: Functionalism (North Star A1 #2). Status: `DONE`.
 
 **Source:** `00_RAW_SOURCES/PA 103 raw notes .pdf`, pp.162-200: class slides on *A Working Peace System: An Argument for the Functional Development of International Organization*, chapters 1-4. Text: `00_RAW_SOURCES/_extracted/PA_103_raw_notes.txt`. Page cites are PDF pages.
 

@@ -12,7 +12,7 @@ const { reading, org } = Astro.props as { reading?: Reading; org?: Org };
       {reading.notes === 'web' && <span class="badge web">WEB: outside research</span>}
       {reading.notes === 'slides' && <span class="badge slides">Notes from class slides</span>}
       {reading.notes === 'reviewer-pdf' && <span class="badge slides">Notes from reviewer PDF</span>}
-      <span class="badge">DRAFT</span>
+      {reading.topicNote ? <span class="badge done">DONE</span> : <span class="badge">DRAFT</span>}
     </>
   )}
   {org && (
@@ -20,7 +20,7 @@ const { reading, org } = Astro.props as { reading?: Reading; org?: Org };
       {org.name_verified ? <span class="badge web">WEB: outside research</span> : <span class="badge flag">FLAG: name unverified</span>}
       {org.topicNote && <span class="badge class">CLASS REPORT: group report incorporated</span>}
       {org.presented && !org.topicNote && <span class="badge presented">PRESENTED: slides not yet filed</span>}
-      <span class="badge">{org.name_verified ? 'DRAFT' : 'TODO'}</span>
+      {!org.name_verified ? <span class="badge">TODO</span> : org.topicNote ? <span class="badge done">DONE</span> : <span class="badge">DRAFT</span>}
       <span class="badge">Reporter: {org.reporter}</span>
     </>
   )}

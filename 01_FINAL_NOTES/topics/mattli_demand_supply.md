@@ -1,6 +1,6 @@
 # Mattli, Walter (1999): Explaining Regional Integration Outcomes
 
-Cluster: Institutions and governance (North Star A1 #18). Status: `DRAFT`.
+Cluster: Institutions and governance (North Star A1 #18). Status: `DONE`.
 
 **Source:** `MATTLI_Explaining Regional Integration Outcomes.pdf` (15 class slides; PDF kept in Downloads, extracted text in `00_RAW_SOURCES/_extracted/MATTLI_Explaining_Regional_Integration_Outcomes.txt`) and the condensed version in `00_RAW_SOURCES/PA 103 raw notes .pdf`, pp.209-212. Slide cites below are deck pages.
 

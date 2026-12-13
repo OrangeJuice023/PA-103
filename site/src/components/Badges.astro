@@ -7,7 +7,8 @@ const { reading, org } = Astro.props as { reading?: Reading; org?: Org };
 <div class="badges">
   {reading && (
     <>
-      <span class={`badge ${reading.covered === 'class' ? 'class' : ''}`}>{reading.covered === 'class' ? 'CLASS: covered in lecture' : 'Not presented yet'}</span>
+      {reading.covered === 'class' ? <span class="badge class">CLASS: covered in lecture</span> : (!reading.presented && <span class="badge">Not covered yet</span>)}
+      {reading.presented && <span class="badge presented">PRESENTED: student report delivered</span>}
       {reading.notes === 'web' && <span class="badge web">WEB: outside research</span>}
       {reading.notes === 'slides' && <span class="badge slides">Notes from class slides</span>}
       {reading.notes === 'reviewer-pdf' && <span class="badge slides">Notes from reviewer PDF</span>}
@@ -18,13 +19,17 @@ const { reading, org } = Astro.props as { reading?: Reading; org?: Org };
     <>
       {org.name_verified ? <span class="badge web">WEB: outside research</span> : <span class="badge flag">FLAG: name unverified</span>}
       {org.topicNote && <span class="badge class">CLASS REPORT: group report incorporated</span>}
+      {org.presented && !org.topicNote && <span class="badge presented">PRESENTED: slides not yet filed</span>}
       <span class="badge">{org.name_verified ? 'DRAFT' : 'TODO'}</span>
       <span class="badge">Reporter: {org.reporter}</span>
     </>
   )}
 </div>
-{reading && reading.notes === 'web' && (
+{reading && reading.notes === 'web' && !reading.presented && (
   <p class="banner">Outside research, not from class slides. Do not present it as professor content. Check against the slides before using it for an exam.</p>
+)}
+{reading && reading.notes === 'web' && reading.presented && (
+  <p class="banner">Presented in class, but no slides or notes were filed, so this page is still outside research. Do not present it as professor content.</p>
 )}
 {org && !org.name_verified && (
   <p class="banner">The name of this organization is not confirmed (see the open questions in 00_NORTH_STAR.md). Nothing is written about it on purpose.</p>
@@ -32,6 +37,9 @@ const { reading, org } = Astro.props as { reading?: Reading; org?: Org };
 {org && org.name_verified && org.topicNote && (
   <p class="banner">The research note below is outside research, but this page also carries the group's class report. For the exam, trust the class report first.</p>
 )}
-{org && org.name_verified && !org.topicNote && (
+{org && org.name_verified && org.presented && !org.topicNote && (
+  <p class="banner">Presented in class, but the group's slides are not filed yet, so the note below is still outside research.</p>
+)}
+{org && org.name_verified && !org.presented && !org.topicNote && (
   <p class="banner">Outside research draft. Replace it with the group's report once they present.</p>
 )}

@@ -5,11 +5,12 @@ import { theoryTabs } from '../../data/tabs';
 import { readings } from '../../data/readings';
 import { clusterBySlug } from '../../data/clusters';
 
-const covered = readings.filter((r) => r.covered === 'class').length;
+const lectured = readings.filter((r) => r.covered === 'class').length;
+const presented = readings.filter((r) => r.presented).length;
 ---
 <BaseLayout title="Theories" pillar="theories" crumbs={[{ label: 'Theories' }]}>
   <h1>Theories of regional integration</h1>
-  <p class="lead">{readings.length} readings. {covered} covered in class so far; the rest are not presented yet.</p>
+  <p class="lead">{readings.length} readings. {lectured} covered in lecture, {presented} student-presented.</p>
   <PillarTabs tabs={theoryTabs} />
   <p class="banner">Some topics are drafts due to limited class sources.</p>
   <h2>Five questions for every reading</h2>
@@ -29,6 +30,7 @@ const covered = readings.filter((r) => r.covered === 'class').length;
         <a href={`/theories/readings/${r.slug}/`}>
           <span class="num-badge">{r.num}</span>
           <span class="t"><b>{r.author.split(',')[0]} ({r.year})</b><span><span class="dot" style={`--dot:${clusterBySlug(r.cluster).color}`}></span>{clusterBySlug(r.cluster).name} &middot; {r.title}</span></span>
+          {r.presented && <span class="tag presented">Presented</span>}
           {r.notes === 'web' && <span class="tag">WEB</span>}
           {r.story && <span class="tag story">Story</span>}
           <span class="chev" aria-hidden="true">&rsaquo;</span>

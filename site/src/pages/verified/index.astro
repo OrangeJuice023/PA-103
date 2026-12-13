@@ -9,17 +9,23 @@ const verifiedOrgs = orgs.filter((o) => o.topicNote);
 const stories = readings.filter((r) => r.story).length + orgs.filter((o) => o.story).length;
 const webReadings = readings.length - verifiedReadings.length;
 const webOrgs = orgs.filter((o) => o.name_verified && !o.topicNote).length;
+const presentedReadings = readings.filter((r) => r.presented);
+const presentedOrgs = orgs.filter((o) => o.presented);
+const missingReadingNotes = presentedReadings.filter((r) => r.notes === 'web');
+const missingOrgNotes = presentedOrgs.filter((o) => !o.topicNote);
 const source = (r: (typeof readings)[number]) =>
   r.notes === 'slides' ? 'Class slides' : r.notes === 'reviewer-pdf' ? 'Reviewer PDF' : 'Outside research';
 ---
 <BaseLayout title="Verified topics" crumbs={[{ label: 'Verified topics' }]}>
   <h1>Verified topics</h1>
-  <p class="lead">These pages are backed by class material: lecture slides, the class reviewer, group reports, or the compiled raw notes. Everything else on the site is still outside research (WEB).</p>
+  <p class="lead">These pages are backed by class material: lecture slides, the class reviewer, group reports, or the compiled raw notes. Everything else on the site is still outside research (WEB). Presented badges come from the December presenters list.</p>
   <p class="banner">Verified means the note comes from class sources, not that it is error-free. Cross-check against your own slides before the exam.</p>
 
   <div class="facts">
     <div class="fact"><b>{verifiedReadings.length}</b><span>theory readings with class notes</span></div>
     <div class="fact"><b>{verifiedOrgs.length}</b><span>organizations with class reports</span></div>
+    <div class="fact"><b>{presentedReadings.length}</b><span>theory readings student-presented</span></div>
+    <div class="fact"><b>{presentedOrgs.length}</b><span>organizations student-presented</span></div>
     <div class="fact"><b>{stories}</b><span>topics with a plain-language story</span></div>
     <div class="fact"><b>{webReadings + webOrgs}</b><span>pages still outside research (WEB)</span></div>
   </div>
@@ -32,6 +38,7 @@ const source = (r: (typeof readings)[number]) =>
           <span class="n">{r.num}</span>
           <span class="t"><b><span class="dot" style={`--dot:${clusterBySlug(r.cluster).color}`}></span>{r.author.split(',')[0]} ({r.year})</b><span>{r.title}</span></span>
           <span class="tag">{source(r)}</span>
+          {r.presented && <span class="tag presented">Presented</span>}
           {r.story && <span class="tag story">Story</span>}
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
@@ -47,7 +54,35 @@ const source = (r: (typeof readings)[number]) =>
           <span class="n">{o.acronym}</span>
           <span class="t"><b>{o.name}</b><span>Reporter: {o.reporter}</span></span>
           <span class="tag">Class report</span>
+          {o.presented && <span class="tag presented">Presented</span>}
           {o.story && <span class="tag story">Story</span>}
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <h2>Presented but materials missing</h2>
+  <p class="lead" style="font-size:1rem">Presented in class per the presenters list, but no slides or notes were filed, so these pages are still WEB. File the materials under <code>00_RAW_SOURCES/</code> to verify them.</p>
+  <ul class="rows">
+    {missingReadingNotes.map((r) => (
+      <li>
+        <a href={`/theories/readings/${r.slug}/`}>
+          <span class="n">{r.num}</span>
+          <span class="t"><b>{r.author.split(',')[0]} ({r.year})</b><span>{r.title}</span></span>
+          <span class="tag presented">Presented</span>
+          <span class="tag">WEB</span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    ))}
+    {missingOrgNotes.map((o) => (
+      <li>
+        <a href={`/organizations/${o.slug}/`}>
+          <span class="n">{o.acronym}</span>
+          <span class="t"><b>{o.name}</b><span>Reporter: {o.reporter}</span></span>
+          <span class="tag presented">Presented</span>
+          <span class="tag">WEB</span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </a>
       </li>

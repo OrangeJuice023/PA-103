@@ -3,10 +3,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PillarTabs from '../../components/PillarTabs.astro';
 import { orgTabs } from '../../data/tabs';
 import { regions, orgs, types } from '../../data/orgs';
+
+const presented = orgs.filter((o) => o.presented).length;
 ---
 <BaseLayout title="Regional Organizations" pillar="organizations" crumbs={[{ label: 'Regional Organizations' }]}>
   <h1>Regional organizations</h1>
-  <p class="lead">{orgs.length} organizations, mostly from the student report list (the UN comes from the class raw notes). Most are outside-research drafts until the groups present.</p>
+  <p class="lead">{orgs.length} organizations, mostly from the student report list (the UN comes from the class raw notes). {presented} groups have presented; the rest are outside-research drafts.</p>
   <PillarTabs tabs={orgTabs} />
   <h2>By region</h2>
   <p class="lead" style="font-size:1rem">{regions.length} groups, {orgs.length} organizations.</p>

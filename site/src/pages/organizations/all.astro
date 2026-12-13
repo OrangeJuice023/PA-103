@@ -13,19 +13,21 @@ const sorted = [...orgs].sort((a, b) => a.acronym.localeCompare(b.acronym));
     <label>Region <select id="f-region"><option value="">All</option>{regions.map((r) => <option value={r.slug}>{r.name}</option>)}</select></label>
     <label>Type <select id="f-type"><option value="">All</option>{types.map((t) => <option value={t.slug}>{t.name}</option>)}</select></label>
     <label>Search <input id="f-q" type="search" placeholder="name or reporter" /></label>
+    <label>Presented <select id="f-presented"><option value="">All</option><option value="yes">Presented</option><option value="no">Not presented</option></select></label>
   </div>
   <div class="tbl-wrap">
     <table class="data" id="tbl">
-      <thead><tr><th>Organization</th><th>Founded</th><th>Region</th><th>Type</th><th>Reporter</th><th>Status</th></tr></thead>
+      <thead><tr><th>Organization</th><th>Founded</th><th>Region</th><th>Type</th><th>Reporter</th><th>Status</th><th>Presented</th></tr></thead>
       <tbody>
         {sorted.map((o) => (
-          <tr data-region={o.region} data-type={o.type} data-q={`${o.acronym} ${o.name} ${o.reporter}`.toLowerCase()}>
+          <tr data-region={o.region} data-type={o.type} data-presented={o.presented ? 'yes' : 'no'} data-q={`${o.acronym} ${o.name} ${o.reporter}`.toLowerCase()}>
             <td><a href={`/organizations/${o.slug}/`}><b>{o.acronym}</b></a><br /><small>{o.name}</small></td>
             <td>{o.founded ?? '—'}</td>
             <td>{regionBySlug(o.region).name}</td>
             <td>{typeBySlug(o.type).name}</td>
             <td>{o.reporter}</td>
             <td>{o.name_verified ? 'WEB draft' : 'TODO: name unverified'}</td>
+            <td>{o.presented ? 'Yes' : '—'}</td>
           </tr>
         ))}
       </tbody>
@@ -33,12 +35,12 @@ const sorted = [...orgs].sort((a, b) => a.acronym.localeCompare(b.acronym));
   </div>
   <script is:inline>
     function apply() {
-      var rg = document.getElementById('f-region').value, ty = document.getElementById('f-type').value, q = document.getElementById('f-q').value.toLowerCase();
+      var rg = document.getElementById('f-region').value, ty = document.getElementById('f-type').value, q = document.getElementById('f-q').value.toLowerCase(), pr = document.getElementById('f-presented').value;
       document.querySelectorAll('#tbl tbody tr').forEach(function (tr) {
-        tr.hidden = !((!rg || tr.dataset.region === rg) && (!ty || tr.dataset.type === ty) && (!q || tr.dataset.q.indexOf(q) >= 0));
+        tr.hidden = !((!rg || tr.dataset.region === rg) && (!ty || tr.dataset.type === ty) && (!pr || tr.dataset.presented === pr) && (!q || tr.dataset.q.indexOf(q) >= 0));
       });
     }
-    ['f-region', 'f-type'].forEach(function (id) { document.getElementById(id).addEventListener('change', apply); });
+    ['f-region', 'f-type', 'f-presented'].forEach(function (id) { document.getElementById(id).addEventListener('change', apply); });
     document.getElementById('f-q').addEventListener('input', apply);
   </script>
 </BaseLayout>
